@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Devlog · Wobyx Games</title>
+<meta name="description" content="How Wobyx Games designs, builds and ships small mobile games.">
+<link rel="canonical" href="https://wobyx.com/devlog/">
+<meta name="theme-color" content="#FBF0E6">
+<link rel="icon" href="/assets/favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="/assets/favicon-48.png" sizes="48x48">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Wobyx Games devlog" href="/devlog/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://wobyx.com/devlog/">
+<meta property="og:title" content="Devlog · Wobyx Games">
+<meta property="og:description" content="How Wobyx Games designs, builds and ships small mobile games.">
+<meta property="og:image" content="https://wobyx.com/assets/og-1200x675.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@wobyxgames">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+
+</head>
+<body class="sub">
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="Wobyx Games home"><img src="/assets/lockup-600.png" alt="Wobyx Games" width="600" height="182"></a>
+    <nav class="nav" aria-label="Main"><a href="/#games">Games</a><a href="/devlog/">Devlog</a><a href="/#about">Studio</a><a href="/#contact">Contact</a></nav>
+    <a class="btn" href="/#contact">Follow us</a>
+  </div>
+</header>
+<main class="page">
+<section class="wrap devlog-head">
+  <div class="label">Devlog</div>
+  <h1>Notes from the jelly lab</h1>
+  <p class="lead">How we design, build and ship small games: puzzles, art, tools and what we learn along the way.</p>
+  <p class="rss"><a class="link" href="/devlog/feed.xml">RSS feed</a></p>
+</section>
+<section class="wrap post-list">
+  <a class="post-card" href="/devlog/one-answer-cat-puzzles/">
+    <time datetime="2026-12-20">20 Dec 2026</time>
+    <h2>How we made 400 cat puzzles that each have exactly one answer</h2>
+    <p>Behind the scenes of Whisker Cottage: how two solvers check every board so you never have to guess, from 5x5 up to 10x10.</p>
+    <span class="link">Read →</span>
+  </a>
+</section>
+</main>
+<footer><div class="wrap"><img src="/assets/lockup-600.png" alt="Wobyx Games" width="600" height="182"><span>© 2026 Wobyx Games</span></div></footer>
+<script>
+  const hd = document.querySelector('header.top');
+  const onScroll = () => hd.classList.toggle('scrolled', scrollY > 10);
+  addEventListener('scroll', onScroll, {passive:true}); onScroll();
+</script>
+</body>
+</html>
