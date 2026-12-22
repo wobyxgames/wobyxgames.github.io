@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why we rebuilt every room of our next game from scratch · Wobyx Games devlog</title>
+<meta name="description" content="Our next game, Tidy Hearts, is a cozy tidy-up puzzle. Here is why we threw away eight finished rooms and rebuilt them as true isometric scenes.">
+<link rel="canonical" href="https://wobyx.com/devlog/rebuilding-rooms-isometric/">
+<meta name="theme-color" content="#FBF0E6">
+<link rel="icon" href="/assets/favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="/assets/favicon-48.png" sizes="48x48">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Wobyx Games devlog" href="/devlog/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://wobyx.com/devlog/rebuilding-rooms-isometric/">
+<meta property="og:title" content="Why we rebuilt every room of our next game from scratch · Wobyx Games devlog">
+<meta property="og:description" content="Our next game, Tidy Hearts, is a cozy tidy-up puzzle. Here is why we threw away eight finished rooms and rebuilt them as true isometric scenes.">
+<meta property="og:image" content="https://wobyx.com/art/devlog/tidy-hearts-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@wobyxgames">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Why we rebuilt every room of our next game from scratch","datePublished":"2026-12-22","author":{"@type":"Organization","name":"Wobyx Games"},"publisher":{"@type":"Organization","name":"Wobyx Games","logo":"https://wobyx.com/assets/icon-640.png"},"image":"https://wobyx.com/art/devlog/tidy-hearts-cover.jpg","mainEntityOfPage":"https://wobyx.com/devlog/rebuilding-rooms-isometric/"}</script>
+</head>
+<body class="sub">
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="Wobyx Games home"><img src="/assets/lockup-600.png" alt="Wobyx Games" width="600" height="182"></a>
+    <nav class="nav" aria-label="Main"><a href="/#games">Games</a><a href="/devlog/">Devlog</a><a href="/#about">Studio</a><a href="/#contact">Contact</a></nav>
+    <a class="btn" href="/#contact">Follow us</a>
+  </div>
+</header>
+<main class="page">
+<article class="post wrap">
+  <a class="back" href="/devlog/">← Devlog</a>
+  <time datetime="2026-12-22">22 December 2026</time>
+  <h1>Why we rebuilt every room of our next game from scratch</h1>
+  <p class="post-lead">Our next game, Tidy Hearts, is a cozy tidy-up puzzle. Here is why we threw away eight finished rooms and rebuilt them as true isometric scenes.</p>
+  <img class="post-hero" src="/art/devlog/tidy-hearts-cover.jpg" alt="">
+  <div class="prose"><p>Our next game is called <strong>Tidy Hearts</strong>. It is a calm tidy-up puzzle: a room is full of clutter, you tap an item that is free, and it flies into its labelled box. Fill a box and it clears. Anything without a box waits on a small shelf with six spaces, and if that shelf fills up, the round is over. Easy to learn, and surprisingly hard to put down.</p>
+<p>Every room belongs to someone. Mia's bedroom on the night before her wedding. Dan's home office. Frank's garden shed. Nadia's bakery. Our motto for the game is <em>every mess tells a story</em>.</p>
+<h2>Eight rooms, all "finished", all wrong</h2>
+<p>A few days ago all eight homes were playable. The rooms looked nice, too. But when we put our screens next to the tidy-up games people already play, the problem was obvious. Our camera sat at eye level, looking at the back wall. Most of the screen was walls and shelves, and the clutter had to squeeze onto a thin strip of floor.</p>
+<p>Players of this genre expect to look down into a room from above, at an angle, so the floor, tables and counters fill the screen. That is where the mess lives. Seeing it from above also makes each item easier to spot and tap.</p>
+<p>So we made the call to redo every room.</p>
+<h2>Building the room first, painting it second</h2>
+<p><img alt="From a plain 3D blockout to the painted kitchen" src="/art/devlog/tidy-hearts-kitchen-steps.jpg" /></p>
+<p>Our first try at a "view from above" came straight from an image generator, and the angles drifted from room to room. A table would sit at one angle and the shelf behind it at another. Once you notice that, you can't stop seeing it.</p>
+<p>The fix was to stop asking an AI to invent the space. Now every room starts as a simple 3D blockout in <strong>Blender</strong>: walls, floor, table, cupboards, all plain shapes. The camera is a true isometric one, tilted about 35 degrees down and turned 45 degrees, so every room in the game shares exactly the same angle.</p>
+<p>Only then does the painting happen. We run an AI painting pass on our own PC over that blockout. It adds the warm storybook look, wood grain, roses on the wall and late-afternoon light, but it has to follow the shapes underneath. The picture above shows the steps for the kitchen, from bare blockout to painted room.</p>
+<p>We use the same trick for the props. The rolling pins, cake tins, lipsticks and teacups are modelled as simple shapes first, painted separately, and then colour-matched to their room so they don't look pasted on.</p>
+<h2>Fewer mistakes, calmer rooms</h2>
+<p>AI art makes mistakes: a chair with three legs, a window that melts into the wall. Two rules help us keep them out:</p>
+<ul>
+<li><strong>The room background is painted empty.</strong> Every item you can tidy is its own separate picture, checked one by one. If one item looks wrong, we redo just that item.</li>
+<li><strong>Every item stays readable.</strong> The level builder keeps each item mostly visible, and items that are covered are shown dimmed, so you're never hunting for something you can't see.</li>
+</ul>
+<p>We also went back over all eight rooms looking for things that were off, and rebuilt nine props that didn't hold up.</p>
+<p><img alt="Four of the rebuilt rooms" src="/art/devlog/tidy-hearts-rooms.jpg" /></p>
+<h2>What's next</h2>
+<p>Tidy Hearts is in its final polish. Boosters, coins and a daily gift are in, and every level is checked by a solver to make sure it can be won. We'll share it here as soon as you can play it.</p>
+<p>In the meantime, our first game, Whisker Cottage, is free to play in your browser.</p></div>
+  <div class="post-cta"><a class="btn purple" href="https://wobyxgames.itch.io/whisker-cottage" target="_blank" rel="noopener">Play Whisker Cottage free</a><a class="link" href="/devlog/">More devlog posts →</a></div>
+</article>
+</main>
+<footer><div class="wrap"><img src="/assets/lockup-600.png" alt="Wobyx Games" width="600" height="182"><span>© 2026 Wobyx Games</span></div></footer>
+<script>
+  const hd = document.querySelector('header.top');
+  const onScroll = () => hd.classList.toggle('scrolled', scrollY > 10);
+  addEventListener('scroll', onScroll, {passive:true}); onScroll();
+</script>
+</body>
+</html>
