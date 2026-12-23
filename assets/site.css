@@ -222,3 +222,4 @@ footer img{height:38px;width:auto}
   .shots.big img{width:62%;flex:none}
   .page{padding-top:96px}
 }
+.feature + .feature{margin-top:32px}
