@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About the studio · Wobyx Games</title>
+<meta name="description" content="Wobyx Games is a small indie studio making calm, clever puzzle games for adults. How we work, what we believe and how we use AI.">
+<link rel="canonical" href="https://wobyx.com/about/">
+<meta name="theme-color" content="#FBF0E6">
+<link rel="icon" href="/assets/favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="/assets/favicon-48.png" sizes="48x48">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Wobyx Games devlog" href="/devlog/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://wobyx.com/about/">
+<meta property="og:title" content="About the studio · Wobyx Games">
+<meta property="og:description" content="Wobyx Games is a small indie studio making calm, clever puzzle games for adults. How we work, what we believe and how we use AI.">
+<meta property="og:image" content="https://wobyx.com/assets/og-1200x675.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@wobyxgames">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+
+</head>
+<body class="sub">
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="Wobyx Games home"><img src="/assets/lockup-600.png" alt="Wobyx Games" width="600" height="182"></a>
+    <nav class="nav" id="menu" aria-label="Main"><a href="/games/">Games</a><a href="/devlog/">Devlog</a><a href="/about/">About</a><a href="/press/">Press</a><a class="nav-cta" href="/games/">Play free</a></nav>
+    <a class="btn hide-sm" href="/games/">Play free</a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<main class="page">
+<div class="wrap page-head"><div class="label">About</div><h1>A small studio for calm, clever games</h1><p class="lead">Wobyx Games makes bite-sized puzzle games that adults actually play: easy to start, hard to put down, kind to your evening.</p></div>
+<section class="sec about" style="padding-top:20px">
+  <div class="wrap about-grid">
+    <div>
+      <div class="label">The studio</div>
+      <h2>Great games don't have to be complicated. <span>They just have to be fun.</span></h2>
+    </div>
+    <div class="rows">
+      <div class="row"><span class="num">01</span><div><h3>Easy to jump into</h3><p>One mechanic, readable in a second. No manuals, no tutorials, no friction.</p></div></div>
+      <div class="row"><span class="num">02</span><div><h3>Hard to put down</h3><p>Tight loops and juicy, tactile feedback that keep you saying "one more go".</p></div></div>
+      <div class="row"><span class="num">03</span><div><h3>Fun to share</h3><p>Moments worth showing a friend, and scores worth beating.</p></div></div>
+    </div>
+  </div>
+</section>
+<div class="wrap game-sec">
+  <div class="label">How we make games</div>
+  <h2>Honest about our tools</h2>
+  <p class="prose-p">Every game starts with rules we design and test ourselves. Our solvers check that every level can be finished, so you never hit an unfair puzzle. We use AI tools for much of the artwork and to help write code and text, always under our own art direction, and we say so on every game page. Read more in the <a class="link" href="/devlog/">devlog</a>.</p>
+</div>
+
+</main>
+<footer>
+  <div class="wrap foot">
+    <div class="foot-brand"><img src="/assets/lockup-600.png" alt="Wobyx Games" width="600" height="182"><p>Small games. Seriously satisfying.</p></div>
+    <div class="foot-col"><b>Games</b><a href="/whisker-cottage/">Whisker Cottage</a><a href="/postcard-mahjong/">Postcard Mahjong</a><a href="/tidy-hearts/">Tidy Hearts</a><a href="/hollyhock-words/">Hollyhock Words</a><a href="/games/">All games</a></div>
+    <div class="foot-col"><b>Studio</b><a href="/about/">About</a><a href="/devlog/">Devlog</a><a href="/press/">Press kit</a><a href="/privacy/">Privacy</a><a href="mailto:wobyxgames@gmail.com">wobyxgames@gmail.com</a></div>
+    <div class="foot-col"><b>Follow</b><a href="https://www.youtube.com/@WobyxGames" target="_blank" rel="noopener">YouTube</a><a href="https://www.instagram.com/wobyxgames" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@wobyxgames" target="_blank" rel="noopener">TikTok</a><a href="https://x.com/wobyxgames" target="_blank" rel="noopener">X</a><a href="https://www.pinterest.com/wobyxgames/" target="_blank" rel="noopener">Pinterest</a><a href="https://wobyxgames.itch.io" target="_blank" rel="noopener">itch.io</a></div>
+  </div>
+  <div class="wrap foot-legal"><span>© 2026 Wobyx Games · <a href="/privacy/">Privacy policy</a></span></div>
+</footer>
+<script>
+  const hd = document.querySelector('header.top');
+  const onScroll = () => hd.classList.toggle('scrolled', scrollY > 10);
+  addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  const mb = document.querySelector('.menu-btn');
+  mb.addEventListener('click', () => { const o = hd.classList.toggle('open'); mb.setAttribute('aria-expanded', o); mb.setAttribute('aria-label', o ? 'Close menu' : 'Open menu'); });
+  document.querySelectorAll('.nav a').forEach(a => { if (location.pathname !== '/' && a.getAttribute('href') !== '/' && location.pathname.startsWith(a.getAttribute('href'))) a.setAttribute('aria-current','page'); });
+</script>
+</body>
+</html>

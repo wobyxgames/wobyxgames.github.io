@@ -42,8 +42,9 @@
 <header class="top">
   <div class="wrap">
     <a class="logo" href="/" aria-label="Wobyx Games home"><img src="/assets/lockup-600.png" alt="Wobyx Games" width="600" height="182"></a>
-    <nav class="nav" aria-label="Main"><a href="/#games">Games</a><a href="/devlog/">Devlog</a><a href="/#about">Studio</a><a href="/#contact">Contact</a></nav>
-    <a class="btn" href="/#contact">Follow us</a>
+    <nav class="nav" id="menu" aria-label="Main"><a href="/games/">Games</a><a href="/devlog/">Devlog</a><a href="/about/">About</a><a href="/press/">Press</a><a class="nav-cta" href="/games/">Play free</a></nav>
+    <a class="btn hide-sm" href="/games/">Play free</a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
   </div>
 </header>
 
@@ -55,7 +56,7 @@
       <h1>Small games.<br><em>Seriously satisfying.</em></h1>
       <p>Wobyx Games makes bite-sized hyper-casual games for busy thumbs. One tap to learn, hard to put down, made to share.</p>
       <div class="actions">
-        <a class="btn purple" href="#games">See our games
+        <a class="btn purple" href="/games/">See our games
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a class="link" href="#contact">Follow the journey →</a>
       </div>
@@ -71,158 +72,61 @@
 <section class="sec" id="games">
   <div class="wrap">
     <div class="head">
-      <div><div class="label">Our games</div><h2>Out now</h2></div>
-      <p class="lead">Simple ideas, polished until every tap feels good. Play our games free in your browser today. Google Play is coming soon.</p>
+      <div><div class="label">Our games</div><h2>Play free today</h2></div>
+      <p class="lead">Calm, clever puzzle games. All free to play in your browser. Google Play is coming soon.</p>
     </div>
-
-    <article class="feature">
-      <a class="feature-cover" href="https://wobyxgames.itch.io/whisker-cottage" target="_blank" rel="noopener">
-        <img src="/art/whisker-cottage/cover.jpg" alt="Whisker Cottage cover: five happy cats under a ribbon that says Every puzzle finds a cat a home" width="630" height="500">
-      </a>
-      <div class="feature-body">
-        <div class="pills"><span class="pill live">Out now · Free</span><span class="pill">Logic puzzle</span><span class="pill">Cozy</span></div>
-        <h3><a href="/whisker-cottage/">Whisker Cottage</a></h3>
-        <p class="tagline">Every puzzle finds a cat a home.</p>
-        <p>A calm logic puzzle for quiet moments. Seat one cat in every row, column and colour, without any cats touching. Solve boards to rescue shelter cats, then decorate their cosy cottage.</p>
-        <ul class="ticks">
-          <li>400 hand-checked boards, from 5×5 to 10×10</li>
-          <li>A new daily puzzle with streak rewards</li>
-          <li>Hints that explain why, and a calm mode with no pressure</li>
-        </ul>
-        <div class="feature-actions">
-          <a class="btn purple" href="https://wobyxgames.itch.io/whisker-cottage" target="_blank" rel="noopener">Play free on itch.io
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          <a class="link" href="/whisker-cottage/">More about the game →</a>
-          <span class="soon-store">Google Play · coming soon</span>
+    <div class="tiles">
+      <article class="tile">
+        <a class="tile-cover" href="/whisker-cottage/"><img src="/art/whisker-cottage/cover.jpg" alt="Whisker Cottage cover" width="630" height="500" loading="lazy"></a>
+        <div class="tile-body">
+          <span class="tile-kind">Logic puzzle</span>
+          <h3><a href="/whisker-cottage/">Whisker Cottage</a></h3>
+          <p>Every puzzle finds a cat a home.</p>
+          <div class="tile-actions"><a class="btn purple sm" href="https://wobyxgames.itch.io/whisker-cottage" target="_blank" rel="noopener">Play free</a><a class="link" href="/whisker-cottage/">Details →</a></div>
         </div>
-      </div>
-      <div class="shots" aria-label="Whisker Cottage screenshots">
-        <img src="/art/whisker-cottage/shot-1.jpg" alt="Home screen with Duchess the cat" width="432" height="768" loading="lazy">
-        <img src="/art/whisker-cottage/shot-2.jpg" alt="Puzzle board: one cat per row, column and colour" width="432" height="768" loading="lazy">
-        <img src="/art/whisker-cottage/shot-3.jpg" alt="Solving a board to rescue a shelter cat" width="432" height="768" loading="lazy">
-        <img src="/art/whisker-cottage/shot-4.jpg" alt="My cats: rescued cats in their cottage" width="432" height="768" loading="lazy">
-        <img src="/art/whisker-cottage/shot-5.jpg" alt="Decorate the cottage with cat trees and cushions" width="432" height="768" loading="lazy">
-        <img src="/art/whisker-cottage/shot-6.jpg" alt="A calm, fair puzzle board" width="432" height="768" loading="lazy">
-      </div>
-    </article>
-
-    <article class="feature">
-      <a class="feature-cover" href="https://wobyxgames.itch.io/postcard-mahjong" target="_blank" rel="noopener">
-        <img src="/art/postcard-mahjong/cover.jpg" alt="Postcard Mahjong cover: a love letter tile and a rose tile in front of a sunset postcard" width="630" height="500" loading="lazy">
-      </a>
-      <div class="feature-body">
-        <div class="pills"><span class="pill live">Out now · Free</span><span class="pill">Mahjong solitaire</span><span class="pill">Relaxing</span></div>
-        <h3><a href="/postcard-mahjong/">Postcard Mahjong</a></h3>
-        <p class="tagline">Every table brings a postcard home.</p>
-        <p>Mahjong solitaire with big, clear tiles. Rose and Arthur wrote to each other for fifty years. Clear a table to uncover a piece of one of their postcards, then read what's written on the back.</p>
-        <ul class="ticks">
-          <li>160 tables that can all be finished, then endless new ones</li>
-          <li>Never a dead end: free shuffle when no match is left</li>
-          <li>A daily table, 20 postcards to collect, no timer and no ads</li>
-        </ul>
-        <div class="feature-actions">
-          <a class="btn purple" href="https://wobyxgames.itch.io/postcard-mahjong" target="_blank" rel="noopener">Play free on itch.io
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          <a class="link" href="/postcard-mahjong/">More about the game →</a>
-          <span class="soon-store">Google Play · coming soon</span>
+      </article>
+      <article class="tile">
+        <a class="tile-cover" href="/postcard-mahjong/"><img src="/art/postcard-mahjong/cover.jpg" alt="Postcard Mahjong cover" width="630" height="500" loading="lazy"></a>
+        <div class="tile-body">
+          <span class="tile-kind">Mahjong solitaire</span>
+          <h3><a href="/postcard-mahjong/">Postcard Mahjong</a></h3>
+          <p>Every table brings a postcard home.</p>
+          <div class="tile-actions"><a class="btn purple sm" href="https://wobyxgames.itch.io/postcard-mahjong" target="_blank" rel="noopener">Play free</a><a class="link" href="/postcard-mahjong/">Details →</a></div>
         </div>
-      </div>
-      <div class="shots" aria-label="Postcard Mahjong screenshots">
-        <img src="/art/postcard-mahjong/shot-1.jpg" alt="Big, clear mahjong tiles" width="432" height="768" loading="lazy">
-        <img src="/art/postcard-mahjong/shot-2.jpg" alt="Match two tiles of a kind" width="432" height="768" loading="lazy">
-        <img src="/art/postcard-mahjong/shot-3.jpg" alt="Uncover a Paris postcard piece by piece" width="432" height="768" loading="lazy">
-        <img src="/art/postcard-mahjong/shot-4.jpg" alt="160 tables, never a dead end" width="432" height="768" loading="lazy">
-        <img src="/art/postcard-mahjong/shot-5.jpg" alt="Rose's postcard collection" width="432" height="768" loading="lazy">
-        <img src="/art/postcard-mahjong/shot-6.jpg" alt="No timer, no ads, plays offline" width="432" height="768" loading="lazy">
-      </div>
-    </article>
-
-    <article class="feature">
-      <a class="feature-cover" href="https://wobyxgames.itch.io/tidy-hearts" target="_blank" rel="noopener">
-        <img src="/art/tidy-hearts/cover.jpg" alt="Tidy Hearts cover: three cozy rooms full of clutter" width="630" height="500" loading="lazy">
-      </a>
-      <div class="feature-body">
-        <div class="pills"><span class="pill live">Out now · Free</span><span class="pill">Sorting puzzle</span><span class="pill">Cozy</span></div>
-        <h3><a href="/tidy-hearts/">Tidy Hearts</a></h3>
-        <p class="tagline">Every mess tells a story.</p>
-        <p>A calm sorting puzzle set in real people's homes. Tap a free item to send it to its box, fill a box with four of a kind, and keep your little shelf from filling up. Every home hides a keepsake and a small story.</p>
-        <ul class="ticks">
-          <li>96 hand-checked levels across 8 cozy homes</li>
-          <li>Warm painted rooms, every item clear and easy to spot</li>
-          <li>Hints, boosters and a calm mode with no pressure</li>
-        </ul>
-        <div class="feature-actions">
-          <a class="btn purple" href="https://wobyxgames.itch.io/tidy-hearts" target="_blank" rel="noopener">Play free on itch.io
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          <a class="link" href="/tidy-hearts/">More about the game →</a>
-          <span class="soon-store">Google Play · coming soon</span>
+      </article>
+      <article class="tile">
+        <a class="tile-cover" href="/tidy-hearts/"><img src="/art/tidy-hearts/cover.jpg" alt="Tidy Hearts cover" width="630" height="500" loading="lazy"></a>
+        <div class="tile-body">
+          <span class="tile-kind">Sorting puzzle</span>
+          <h3><a href="/tidy-hearts/">Tidy Hearts</a></h3>
+          <p>Every mess tells a story.</p>
+          <div class="tile-actions"><a class="btn purple sm" href="https://wobyxgames.itch.io/tidy-hearts" target="_blank" rel="noopener">Play free</a><a class="link" href="/tidy-hearts/">Details →</a></div>
         </div>
-      </div>
-      <div class="shots" aria-label="Tidy Hearts screenshots">
-        <img src="/art/tidy-hearts/shot-1.jpg" alt="Every mess tells a story: a cluttered kitchen" width="432" height="768" loading="lazy">
-        <img src="/art/tidy-hearts/shot-2.jpg" alt="Tap to sort items into their boxes" width="432" height="768" loading="lazy">
-        <img src="/art/tidy-hearts/shot-3.jpg" alt="Magnet and shuffle boosters" width="432" height="768" loading="lazy">
-        <img src="/art/tidy-hearts/shot-4.jpg" alt="Eight cozy homes on the village map" width="432" height="768" loading="lazy">
-        <img src="/art/tidy-hearts/shot-5.jpg" alt="Mia's bedroom is tidy: her mum's old veil" width="432" height="768" loading="lazy">
-        <img src="/art/tidy-hearts/shot-6.jpg" alt="Calm, offline, no ads" width="432" height="768" loading="lazy">
-      </div>
-    </article>
-
-    <article class="feature">
-      <a class="feature-cover" href="https://wobyxgames.itch.io/hollyhock-words" target="_blank" rel="noopener">
-        <img src="/art/hollyhock-words/cover.jpg" alt="Hollyhock Words cover: letter tiles in front of a cottage garden" width="630" height="500" loading="lazy">
-      </a>
-      <div class="feature-body">
-        <div class="pills"><span class="pill live">Out now · Free</span><span class="pill">Word puzzle</span><span class="pill">Cozy</span></div>
-        <h3><a href="/hollyhock-words/">Hollyhock Words</a></h3>
-        <p class="tagline">Read the clue. Spell the word. Grow the garden.</p>
-        <p>A calm word puzzle with a garden at its heart. Read the clue, then tap the word's letters in the pile. Letters nobody needs yet wait in your tray, so think before you tap. Every win helps a neighbour's garden bloom.</p>
-        <ul class="ticks">
-          <li>150 levels across 10 garden stories, all checked to be winnable</li>
-          <li>Nearly 600 everyday words with friendly clues</li>
-          <li>A daily puzzle, big clear letters and a calm mode</li>
-        </ul>
-        <div class="feature-actions">
-          <a class="btn purple" href="https://wobyxgames.itch.io/hollyhock-words" target="_blank" rel="noopener">Play free on itch.io
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          <a class="link" href="/hollyhock-words/">More about the game →</a>
-          <span class="soon-store">Google Play · coming soon</span>
+      </article>
+      <article class="tile">
+        <a class="tile-cover" href="/hollyhock-words/"><img src="/art/hollyhock-words/cover.jpg" alt="Hollyhock Words cover" width="630" height="500" loading="lazy"></a>
+        <div class="tile-body">
+          <span class="tile-kind">Word puzzle</span>
+          <h3><a href="/hollyhock-words/">Hollyhock Words</a></h3>
+          <p>Read the clue. Spell the word. Grow the garden.</p>
+          <div class="tile-actions"><a class="btn purple sm" href="https://wobyxgames.itch.io/hollyhock-words" target="_blank" rel="noopener">Play free</a><a class="link" href="/hollyhock-words/">Details →</a></div>
         </div>
-      </div>
-      <div class="shots" aria-label="Hollyhock Words screenshots">
-        <img src="/art/hollyhock-words/shot-1.jpg" alt="Read the clue and spell the word" width="432" height="768" loading="lazy">
-        <img src="/art/hollyhock-words/shot-2.jpg" alt="Every win makes a garden grow" width="432" height="768" loading="lazy">
-        <img src="/art/hollyhock-words/shot-3.jpg" alt="Clever clues, hidden letters" width="432" height="768" loading="lazy">
-        <img src="/art/hollyhock-words/shot-4.jpg" alt="Ten gardens on Hollyhock Lane" width="432" height="768" loading="lazy">
-        <img src="/art/hollyhock-words/shot-5.jpg" alt="A new puzzle every day" width="432" height="768" loading="lazy">
-        <img src="/art/hollyhock-words/shot-6.jpg" alt="Calm, offline, no ads" width="432" height="768" loading="lazy">
-      </div>
-    </article>
-
-    <div class="head lab-head">
-      <div><div class="label">In the lab</div><h2>Coming next</h2></div>
+      </article>
     </div>
-    <div class="cards two">
-      <article class="gcard"><div class="art" style="background-image:url(/art/mech-3.jpg)"><span class="chip">Merging</span></div>
-        <div class="meta"><h3>More on the way</h3><span class="status">Prototyping</span></div>
-        <p>Squish two into one. Then do it again.</p></article>
-    </div>
+    <p class="more"><a class="link" href="/games/">See all games and what's coming next →</a></p>
   </div>
 </section>
 
-<section class="sec about" id="about">
-  <div class="wrap about-grid">
-    <div>
-      <div class="label">The studio</div>
-      <h2>Great games don't have to be complicated. <span>They just have to be fun.</span></h2>
+<section class="sec latest">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="label">Devlog</div><h2>Behind the scenes</h2></div>
+      <p class="lead">How we design, build and ship our games. <a class="link" href="/devlog/">All posts →</a></p>
     </div>
-    <div class="rows">
-      <div class="row"><span class="num">01</span><div><h3>Easy to jump into</h3><p>One mechanic, readable in a second. No manuals, no tutorials, no friction.</p></div></div>
-      <div class="row"><span class="num">02</span><div><h3>Hard to put down</h3><p>Tight loops and juicy, tactile feedback that keep you saying "one more go".</p></div></div>
-      <div class="row"><span class="num">03</span><div><h3>Fun to share</h3><p>Moments worth showing a friend, and scores worth beating.</p></div></div>
-    </div>
+    <!--LATEST--><div class="post-list" style="margin-top:0"><a class="post-card" href="/devlog/rebuilding-rooms-isometric/"><time datetime="2026-12-22">22 Dec 2026</time><h2>Why we rebuilt every room of our next game from scratch</h2><p>Our next game, Tidy Hearts, is a cozy tidy-up puzzle. Here is why we threw away eight finished rooms and rebuilt them as true isometric scenes.</p><span class="link">Read →</span></a><a class="post-card" href="/devlog/one-answer-cat-puzzles/"><time datetime="2026-12-20">20 Dec 2026</time><h2>How we made 400 cat puzzles that each have exactly one answer</h2><p>Behind the scenes of Whisker Cottage: how two solvers check every board so you never have to guess, from 5x5 up to 10x10.</p><span class="link">Read →</span></a></div><!--/LATEST-->
   </div>
 </section>
+
 
 <section class="sec" id="contact">
   <div class="wrap">
@@ -245,12 +149,23 @@
   </div>
 </section>
 
-<footer><div class="wrap"><img src="/assets/lockup-600.png" alt="Wobyx Games" width="600" height="182"><span><a href="/privacy/">Privacy</a> · © 2026 Wobyx Games</span></div></footer>
+<footer>
+  <div class="wrap foot">
+    <div class="foot-brand"><img src="/assets/lockup-600.png" alt="Wobyx Games" width="600" height="182"><p>Small games. Seriously satisfying.</p></div>
+    <div class="foot-col"><b>Games</b><a href="/whisker-cottage/">Whisker Cottage</a><a href="/postcard-mahjong/">Postcard Mahjong</a><a href="/tidy-hearts/">Tidy Hearts</a><a href="/hollyhock-words/">Hollyhock Words</a><a href="/games/">All games</a></div>
+    <div class="foot-col"><b>Studio</b><a href="/about/">About</a><a href="/devlog/">Devlog</a><a href="/press/">Press kit</a><a href="/privacy/">Privacy</a><a href="mailto:wobyxgames@gmail.com">wobyxgames@gmail.com</a></div>
+    <div class="foot-col"><b>Follow</b><a href="https://www.youtube.com/@WobyxGames" target="_blank" rel="noopener">YouTube</a><a href="https://www.instagram.com/wobyxgames" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@wobyxgames" target="_blank" rel="noopener">TikTok</a><a href="https://x.com/wobyxgames" target="_blank" rel="noopener">X</a><a href="https://www.pinterest.com/wobyxgames/" target="_blank" rel="noopener">Pinterest</a><a href="https://wobyxgames.itch.io" target="_blank" rel="noopener">itch.io</a></div>
+  </div>
+  <div class="wrap foot-legal"><span>© 2026 Wobyx Games · <a href="/privacy/">Privacy policy</a></span></div>
+</footer>
 
 <script>
   const hd = document.querySelector('header.top');
   const onScroll = () => hd.classList.toggle('scrolled', scrollY > 10);
   addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  const mb = document.querySelector('.menu-btn');
+  mb.addEventListener('click', () => { const o = hd.classList.toggle('open'); mb.setAttribute('aria-expanded', o); mb.setAttribute('aria-label', o ? 'Close menu' : 'Open menu'); });
+  document.querySelectorAll('.nav a').forEach(a => { if (location.pathname !== '/' && a.getAttribute('href') !== '/' && location.pathname.startsWith(a.getAttribute('href'))) a.setAttribute('aria-current','page'); });
   const m = document.getElementById('mascot');
   const boing = () => { m.classList.remove('boing'); void m.offsetWidth; m.classList.add('boing'); };
   m.addEventListener('click', boing);

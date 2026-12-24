@@ -28,8 +28,9 @@
 <header class="top">
   <div class="wrap">
     <a class="logo" href="/" aria-label="Wobyx Games home"><img src="/assets/lockup-600.png" alt="Wobyx Games" width="600" height="182"></a>
-    <nav class="nav" aria-label="Main"><a href="/#games">Games</a><a href="/devlog/">Devlog</a><a href="/#about">Studio</a><a href="/#contact">Contact</a></nav>
-    <a class="btn" href="/#contact">Follow us</a>
+    <nav class="nav" id="menu" aria-label="Main"><a href="/games/">Games</a><a href="/devlog/">Devlog</a><a href="/about/">About</a><a href="/press/">Press</a><a class="nav-cta" href="/games/">Play free</a></nav>
+    <a class="btn hide-sm" href="/games/">Play free</a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
   </div>
 </header>
 <main class="page">
@@ -59,11 +60,22 @@
   <div class="post-cta"><a class="btn purple" href="https://wobyxgames.itch.io/whisker-cottage" target="_blank" rel="noopener">Play Whisker Cottage free</a><a class="link" href="/devlog/">More devlog posts →</a></div>
 </article>
 </main>
-<footer><div class="wrap"><img src="/assets/lockup-600.png" alt="Wobyx Games" width="600" height="182"><span><a href="/privacy/">Privacy</a> · © 2026 Wobyx Games</span></div></footer>
+<footer>
+  <div class="wrap foot">
+    <div class="foot-brand"><img src="/assets/lockup-600.png" alt="Wobyx Games" width="600" height="182"><p>Small games. Seriously satisfying.</p></div>
+    <div class="foot-col"><b>Games</b><a href="/whisker-cottage/">Whisker Cottage</a><a href="/postcard-mahjong/">Postcard Mahjong</a><a href="/tidy-hearts/">Tidy Hearts</a><a href="/hollyhock-words/">Hollyhock Words</a><a href="/games/">All games</a></div>
+    <div class="foot-col"><b>Studio</b><a href="/about/">About</a><a href="/devlog/">Devlog</a><a href="/press/">Press kit</a><a href="/privacy/">Privacy</a><a href="mailto:wobyxgames@gmail.com">wobyxgames@gmail.com</a></div>
+    <div class="foot-col"><b>Follow</b><a href="https://www.youtube.com/@WobyxGames" target="_blank" rel="noopener">YouTube</a><a href="https://www.instagram.com/wobyxgames" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@wobyxgames" target="_blank" rel="noopener">TikTok</a><a href="https://x.com/wobyxgames" target="_blank" rel="noopener">X</a><a href="https://www.pinterest.com/wobyxgames/" target="_blank" rel="noopener">Pinterest</a><a href="https://wobyxgames.itch.io" target="_blank" rel="noopener">itch.io</a></div>
+  </div>
+  <div class="wrap foot-legal"><span>© 2026 Wobyx Games · <a href="/privacy/">Privacy policy</a></span></div>
+</footer>
 <script>
   const hd = document.querySelector('header.top');
   const onScroll = () => hd.classList.toggle('scrolled', scrollY > 10);
   addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  const mb = document.querySelector('.menu-btn');
+  mb.addEventListener('click', () => { const o = hd.classList.toggle('open'); mb.setAttribute('aria-expanded', o); mb.setAttribute('aria-label', o ? 'Close menu' : 'Open menu'); });
+  document.querySelectorAll('.nav a').forEach(a => { if (location.pathname !== '/' && a.getAttribute('href') !== '/' && location.pathname.startsWith(a.getAttribute('href'))) a.setAttribute('aria-current','page'); });
 </script>
 </body>
 </html>
