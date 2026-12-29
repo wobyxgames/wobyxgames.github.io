@@ -301,3 +301,10 @@ a.ua-box:hover .ua-more{text-decoration:underline}
 .contact-email{margin:34px 0 80px;color:var(--ink-2)}
 .contact-email .socials{margin-top:14px}
 @media(max-width:760px){.contact-grid{grid-template-columns:1fr}}
+
+/* Mobile coming soon band */
+.soon-box{position:relative;border-radius:28px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(60,20,40,.5)}
+.soon-box img{display:block;width:100%;height:auto}
+.soon-cap{position:absolute;left:0;right:0;bottom:0;padding:18px 26px;display:flex;gap:14px;align-items:center;flex-wrap:wrap;color:#fff;font-weight:600;background:linear-gradient(transparent,rgba(30,12,24,.75))}
+.soon-pill{background:#FFC93C;color:#1F1B29;border-radius:99px;padding:6px 14px;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+@media(max-width:760px){.soon-cap{position:static;background:#2a1626;padding:14px 18px}}
