@@ -1,6 +1,6 @@
 :root{
   --ink:#1F1B29; --ink-2:#4B4658; --mute:#7A7486;
-  --cream:#FBF0E6; --peach:#FBE9DC; --paper:#FFFBF7; --line:rgba(31,27,41,.09);
+  --cream:#F7F7FC; --peach:#F0EFF9; --paper:#FFFBF7; --line:rgba(31,27,41,.09);
   --purple:#8A3FE0; --purple-d:#6A28BC; --teal:#2FBFAA; --yellow:#FFC93C; --coral:#F3776D;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -24,7 +24,7 @@ img{display:block;max-width:100%;height:auto}
 
 /* header */
 header.top{position:fixed;inset:0 0 auto;z-index:50;padding:16px 0;transition:background .25s,box-shadow .25s,padding .25s}
-header.top.scrolled{background:rgba(251,240,230,.82);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line),0 10px 30px -20px rgba(31,27,41,.35);padding:10px 0}
+header.top.scrolled{background:rgba(247,247,252,.82);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line),0 10px 30px -20px rgba(31,27,41,.35);padding:10px 0}
 header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px}
 .logo img{height:52px;width:auto}
 .nav{display:flex;gap:34px;font-weight:600;font-size:1rem}
@@ -34,7 +34,7 @@ header .btn{padding:11px 20px;font-size:.95rem;border-radius:12px;box-shadow:0 4
 
 /* hero */
 .hero{position:relative;background:var(--peach);padding:150px 0 90px;overflow:hidden}
-.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:120px;background:linear-gradient(180deg,rgba(251,240,230,0),var(--cream));z-index:1}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:120px;background:linear-gradient(180deg,rgba(247,247,252,0),var(--cream));z-index:1}
 .hero-art{position:absolute;right:-60px;top:40px;width:min(1180px,78vw);z-index:0;animation:drift 7s ease-in-out infinite}
 .hero-art img{width:100%;-webkit-mask:radial-gradient(ellipse 68% 66% at 60% 46%,#000 52%,transparent 76%);mask:radial-gradient(ellipse 68% 66% at 60% 46%,#000 52%,transparent 76%)}
 @keyframes drift{50%{transform:translateY(-12px)}}
@@ -265,8 +265,8 @@ footer .foot-legal{margin-top:34px;display:block}
 @media (max-width:760px){
   .menu-btn{display:flex}
   .hide-sm{display:none}
-  header.top.open{background:rgba(251,240,230,.97)}
-  header.top.open .nav{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:rgba(251,240,230,.98);padding:8px 22px 22px;box-shadow:0 20px 30px -20px rgba(31,27,41,.35)}
+  header.top.open{background:rgba(247,247,252,.97)}
+  header.top.open .nav{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:rgba(247,247,252,.98);padding:8px 22px 22px;box-shadow:0 20px 30px -20px rgba(31,27,41,.35)}
   header.top.open .nav a{padding:14px 4px;border-bottom:1px solid var(--line);font-size:1.15rem;opacity:1}
   header.top.open .nav .nav-cta{display:block;margin-top:14px;text-align:center;background:var(--purple);color:#fff;border-radius:14px;border:0}
   .tiles{grid-template-columns:1fr 1fr;gap:12px}
